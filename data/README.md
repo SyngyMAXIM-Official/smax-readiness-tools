@@ -9,7 +9,7 @@ Plain JSON restating public regulatory facts that the SMAX readiness tools are b
 | [`saudi-regulators.json`](saudi-regulators.json) | Bodies a Saudi institution may answer to, by institution type | ETEC/NCAAA, TVTC, SCFHS, HRDF, TGA |
 | [`us-stats-key-dates.json`](us-stats-key-dates.json) | The STATS earnings test and its key dates | Federal Register final rule; FSA electronic announcements |
 
-Each file has a `last_reviewed` date. Regulations change; the official source is always the authority. If you spot a change, [open a rule-change issue](../../../issues/new?template=rule-change.yml).
+Each file has a `last_reviewed` date. Regulations change; the official source is always the authority. If you spot a change, [open a rule-change issue](https://github.com/SyngyMAXIM-Official/smax-readiness-tools/issues/new?template=rule-change.yml).
 
 ## Licence
 

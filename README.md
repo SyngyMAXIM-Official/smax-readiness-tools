@@ -64,7 +64,7 @@ The regulatory facts behind the tools are published here as JSON under CC BY 4.0
 
 ## Report a rule change or give feedback
 
-Rules move fast. If a date, threshold or body has changed, [open a rule-change issue](../../issues/new?template=rule-change.yml) with a link to the official source. For anything else, [send feedback](../../issues/new?template=feedback.yml).
+Rules move fast. If a date, threshold or body has changed, [open a rule-change issue](https://github.com/SyngyMAXIM-Official/smax-readiness-tools/issues/new?template=rule-change.yml) with a link to the official source. For anything else, [send feedback](https://github.com/SyngyMAXIM-Official/smax-readiness-tools/issues/new?template=feedback.yml).
 
 ## About SMAX
 
