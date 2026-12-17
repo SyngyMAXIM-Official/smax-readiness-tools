@@ -4,7 +4,7 @@
 
 Licensed under the Creative Commons Attribution 4.0 International licence (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/legalcode
 
-Credit: "SMAX readiness tools by SyngyMAXIM, https://github.com/syngymaxim/smax-readiness-tools".
+Credit: "SMAX readiness tools by SyngyMAXIM, https://github.com/SyngyMAXIM-Official/smax-readiness-tools".
 
 ## Everything else
 

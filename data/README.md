@@ -15,4 +15,4 @@ Each file has a `last_reviewed` date. Regulations change; the official source is
 
 The files in this folder are licensed under [Creative Commons Attribution 4.0 (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). Credit it as:
 
-> Source: SMAX readiness tools by SyngyMAXIM, https://github.com/syngymaxim/smax-readiness-tools
+> Source: SMAX readiness tools by SyngyMAXIM, https://github.com/SyngyMAXIM-Official/smax-readiness-tools
