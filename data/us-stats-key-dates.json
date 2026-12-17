@@ -1,0 +1,44 @@
+{
+ "name": "US STATS earnings accountability: key dates",
+ "country": "US",
+ "last_reviewed": "2026-12-16",
+ "notes": [
+  "STATS replaces the Financial Value Transparency and Gainful Employment (FVT/GE) reporting rules.",
+  "General information, not legal advice. Check current Department of Education and FSA guidance."
+ ],
+ "rule": {
+  "effective": "2027-07-01",
+  "test": "Median earnings of completers in the fourth tax year after completion, from IRS data, must equal or exceed the median earnings of working adults with the level of education below (for undergraduate programmes: high school graduates aged 25 to 34 not in college, in the state, or nationally if most students are from out of state).",
+  "consequence": "A programme that fails in two of three consecutive years loses Direct Loan eligibility for two years."
+ },
+ "dates": [
+  {
+   "date": "2026-07-01",
+   "event": "Final STATS and earnings accountability rule published in the Federal Register."
+  },
+  {
+   "date": "2026-08-31",
+   "event": "Some provisions of the final rule take effect early (the 34 CFR part 685 changes, per the Federal Register)."
+  },
+  {
+   "date": "2026-10-01",
+   "event": "Original 2026 reporting date: the final FVT/GE cycle, with the option to report the STATS way early. ED later extended it to January 15, 2027."
+  },
+  {
+   "date": "2027-01-15",
+   "event": "Final deadline for outstanding FVT/GE data for the 2024, 2025 and 2026 cycles, whether you report FVT/GE or STATS early. ED says there will be no extensions."
+  },
+  {
+   "date": "2027-07-01",
+   "event": "Rule generally takes effect. STATS replaces FVT/GE. First earnings premium results are expected for 2027."
+  },
+  {
+   "date": "2027-10-01",
+   "event": "Annual STATS reporting, every October 1 from here on."
+  },
+  {
+   "date": "2028-07-01",
+   "event": "Delayed start for programs whose graduates rely on tipped income (for example cosmetology and barbering, if they qualify)."
+  }
+ ]
+}

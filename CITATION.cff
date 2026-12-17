@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this data, please cite it as below."
+title: "SMAX readiness tools: open regulatory data for US, Saudi and UAE higher education"
+authors:
+  - name: "SyngyMAXIM"
+    website: "https://syngymaxim.com/"
+date-released: 2026-12-16
+license: CC-BY-4.0
+repository-code: "https://github.com/syngymaxim/smax-readiness-tools"
+url: "https://syngymaxim.com/"
+keywords: [higher-education, accreditation, title-iv, obef, uae, saudi-arabia, student-information-system]

@@ -1,0 +1,154 @@
+{
+ "name": "Bodies a UAE higher education or training institution may answer to",
+ "country": "AE",
+ "last_reviewed": "2026-12-16",
+ "notes": [
+  "General information, not legal advice. Confirm which approvals apply to your institution with each body."
+ ],
+ "bodies": [
+  {
+   "applies_to": "All institutions",
+   "filter": "all",
+   "en": {
+    "name": "MoHESR",
+    "role": "Federal licence, programme or institutional accreditation, data integration and penalties under Federal Decree-Law No. 31 of 2025."
+   },
+   "ar": {
+    "name": "وزارة التعليم العالي والبحث العلمي",
+    "role": "الترخيص الاتحادي واعتماد البرامج أو المؤسسة والربط الإلكتروني والجزاءات بموجب المرسوم بقانون اتحادي رقم 31 لسنة 2025."
+   }
+  },
+  {
+   "applies_to": "Universities and colleges (incl. free-zone)",
+   "filter": "he",
+   "en": {
+    "name": "CAA",
+    "role": "Programme accreditation, the Outcome-Based Evaluation Framework and assessment-quality reviews."
+   },
+   "ar": {
+    "name": "مفوضية الاعتماد الأكاديمي",
+    "role": "اعتماد البرامج وإطار التقييم القائم على المخرجات ومراجعات جودة التقييم."
+   }
+  },
+  {
+   "applies_to": "Universities and colleges (incl. free-zone)",
+   "filter": "he",
+   "en": {
+    "name": "HEDB (formerly CHEDS)",
+    "role": "Student, programme, graduate and staff data submissions, moving to a master API."
+   },
+   "ar": {
+    "name": "HEDB (سابقًا CHEDS)",
+    "role": "تقديم بيانات الطلبة والبرامج والخريجين والموظفين، مع الانتقال إلى واجهة برمجية رئيسية."
+   }
+  },
+  {
+   "applies_to": "Free-zone institutions in Dubai",
+   "filter": "free+dxb",
+   "en": {
+    "name": "KHDA",
+    "role": "Local authorisation for Dubai free-zone institutions, before the federal licence."
+   },
+   "ar": {
+    "name": "هيئة المعرفة والتنمية البشرية",
+    "role": "التصريح المحلي للمنشآت في المناطق الحرة بدبي، قبل الترخيص الاتحادي."
+   }
+  },
+  {
+   "applies_to": "Free-zone institutions outside Dubai",
+   "filter": "free+oth",
+   "en": {
+    "name": "Your free zone’s local authority",
+    "role": "Local authorisation comes before the federal licence."
+   },
+   "ar": {
+    "name": "الجهة المحلية في منطقتك الحرة",
+    "role": "التصريح المحلي يسبق الترخيص الاتحادي."
+   }
+  },
+  {
+   "applies_to": "Universities and colleges in Abu Dhabi",
+   "filter": "auh+he",
+   "en": {
+    "name": "ADEK",
+    "role": "Education regulator in Abu Dhabi. Confirm which local approvals apply to you."
+   },
+   "ar": {
+    "name": "دائرة التعليم والمعرفة",
+    "role": "الجهة المنظمة للتعليم في أبوظبي. تأكد من الموافقات المحلية التي تنطبق عليك."
+   }
+  },
+  {
+   "applies_to": "TVET institutes and training centres",
+   "filter": "tvet",
+   "en": {
+    "name": "National Qualifications Centre",
+    "role": "Vocational qualifications, recognition of prior learning and QFEmirates levels."
+   },
+   "ar": {
+    "name": "المركز الوطني للمؤهلات",
+    "role": "المؤهلات المهنية والاعتراف بالتعلم السابق ومستويات منظومة المؤهلات الإماراتية."
+   }
+  },
+  {
+   "applies_to": "TVET in Abu Dhabi",
+   "filter": "tvet+auh",
+   "en": {
+    "name": "ACTVET",
+    "role": "Regulates technical and vocational education and training in Abu Dhabi."
+   },
+   "ar": {
+    "name": "مركز أبوظبي للتعليم والتدريب التقني والمهني",
+    "role": "ينظم التعليم والتدريب التقني والمهني في أبوظبي."
+   }
+  },
+  {
+   "applies_to": "TVET in Dubai",
+   "filter": "tvet+dxb",
+   "en": {
+    "name": "KHDA",
+    "role": "Permits for training institutes and their courses in Dubai."
+   },
+   "ar": {
+    "name": "هيئة المعرفة والتنمية البشرية",
+    "role": "تصاريح معاهد التدريب ودوراتها في دبي."
+   }
+  },
+  {
+   "applies_to": "Institutions with licensed professional programmes",
+   "filter": "lic",
+   "en": {
+    "name": "Professional licensing bodies",
+    "role": "DHA, DOH and MOHAP for health; Ministry of Justice for law; Ministry of Education for teaching; GCAA for aviation, and others."
+   },
+   "ar": {
+    "name": "جهات الترخيص المهني",
+    "role": "هيئة الصحة بدبي ودائرة الصحة أبوظبي ووزارة الصحة ووقاية المجتمع للصحة، ووزارة العدل للمحاماة، ووزارة التربية والتعليم للتدريس، والهيئة العامة للطيران المدني للطيران، وغيرها."
+   }
+  },
+  {
+   "applies_to": "All institutions",
+   "filter": "all",
+   "en": {
+    "name": "Nafis",
+    "role": "Private-sector jobs and support for Emirati graduates."
+   },
+   "ar": {
+    "name": "نافس",
+    "role": "وظائف القطاع الخاص ودعم الخريجين المواطنين."
+   }
+  },
+  {
+   "applies_to": "All institutions",
+   "filter": "all",
+   "en": {
+    "name": "Personal data protection",
+    "role": "Federal Decree-Law No. 45 of 2021, for student and graduate data."
+   },
+   "ar": {
+    "name": "حماية البيانات الشخصية",
+    "role": "المرسوم بقانون اتحادي رقم 45 لسنة 2021، لبيانات الطلبة والخريجين."
+   }
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+name: Feedback or idea
+description: Something unclear, missing or broken in a tool
+title: "[Feedback] "
+labels: ["feedback"]
+body:
+  - type: dropdown
+    id: tool
+    attributes:
+      label: Which tool?
+      options: [STATS (US), Istifa (Saudi Arabia), Natija (UAE)]
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: What happened, or what would help?
+      description: Please do not post your institution's answers or any personal data.
+    validations:
+      required: true

@@ -1,0 +1,118 @@
+{
+ "name": "Bodies a Saudi university, college or training institute may answer to",
+ "country": "SA",
+ "last_reviewed": "2026-12-16",
+ "notes": [
+  "General information, not legal advice. Confirm which approvals apply to your institution with each body."
+ ],
+ "bodies": [
+  {
+   "applies_to": "Universities and colleges",
+   "filter": "univ",
+   "en": {
+    "name": "ETEC / NCAAA",
+    "role": "Institutional and program accreditation, with a self-study and evidence for each standard."
+   },
+   "ar": {
+    "name": "هيئة تقويم التعليم والتدريب / اعتماد",
+    "role": "الاعتماد المؤسسي والبرامجي، بدراسة ذاتية وشواهد لكل معيار."
+   }
+  },
+  {
+   "applies_to": "Universities and colleges",
+   "filter": "univ",
+   "en": {
+    "name": "ETEC / Jahiziya",
+    "role": "Standardised tests for graduating students and a performance card for your institution."
+   },
+   "ar": {
+    "name": "برنامج جاهزية",
+    "role": "اختبارات معيارية للمتوقع تخرجهم وبطاقة أداء لمنشأتك."
+   }
+  },
+  {
+   "applies_to": "Universities and colleges",
+   "filter": "univ",
+   "en": {
+    "name": "SCE, if you teach engineering",
+    "role": "Graduates need professional accreditation to practise."
+   },
+   "ar": {
+    "name": "الهيئة السعودية للمهندسين، إن وُجدت برامج هندسية",
+    "role": "يحتاج الخريجون إلى الاعتماد المهني لمزاولة المهنة."
+   }
+  },
+  {
+   "applies_to": "Private training institutes",
+   "filter": "tvtc",
+   "en": {
+    "name": "TVTC",
+    "role": "Facility licence, activation of each program, accredited trainers and inspections."
+   },
+   "ar": {
+    "name": "المؤسسة العامة للتدريب التقني والمهني",
+    "role": "ترخيص المنشأة وتفعيل كل برنامج واعتماد المدربين وجولات التفتيش."
+   }
+  },
+  {
+   "applies_to": "Private training institutes",
+   "filter": "tvtc",
+   "en": {
+    "name": "ETEC / Masar",
+    "role": "Training accreditation, prepared in stages and requested when ready."
+   },
+   "ar": {
+    "name": "هيئة تقويم التعليم والتدريب / مسار",
+    "role": "اعتماد التدريب، بتهيئة على مراحل وطلب عند الجاهزية."
+   }
+  },
+  {
+   "applies_to": "Institutions with health programmes",
+   "filter": "health",
+   "en": {
+    "name": "SCFHS",
+    "role": "Licensure exam results for your graduates, published by college."
+   },
+   "ar": {
+    "name": "الهيئة السعودية للتخصصات الصحية",
+    "role": "نتائج اختبار الترخيص لخريجيك، وتُنشر حسب الكلية."
+   }
+  },
+  {
+   "applies_to": "Driver and gig-economy training",
+   "filter": "gig",
+   "en": {
+    "name": "TGA and freelance.sa",
+    "role": "Driver permits and training rules, and the freelance work document."
+   },
+   "ar": {
+    "name": "الهيئة العامة للنقل ومنصة العمل الحر",
+    "role": "تصاريح السائقين وقواعد تدريبهم، ووثيقة العمل الحر."
+   }
+  },
+  {
+   "applies_to": "All institutions",
+   "filter": "all",
+   "en": {
+    "name": "HRDF",
+    "role": "Conditions of Tamheer, cooperative training and freelance support programs."
+   },
+   "ar": {
+    "name": "صندوق تنمية الموارد البشرية",
+    "role": "شروط برامج تمهير والتدريب التعاوني ودعم العمل الحر."
+   }
+  },
+  {
+   "applies_to": "All institutions",
+   "filter": "all",
+   "en": {
+    "name": "National Qualifications Framework and PDPL",
+    "role": "The level of each program, and lawful handling of student and graduate data."
+   },
+   "ar": {
+    "name": "الإطار الوطني للمؤهلات ونظام حماية البيانات الشخصية",
+    "role": "مستوى كل برنامج، والتعامل النظامي مع بيانات الطلاب والخريجين."
+   }
+  }
+ ]
+}

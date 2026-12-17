@@ -1,0 +1,457 @@
+{
+ "name": "UAE MoHESR Outcome-Based Evaluation Framework: measures, weights and performance bands",
+ "source": {
+  "title": "Outcome-Based Evaluation Framework (OBEF) Guidebook",
+  "publisher": "UAE Ministry of Higher Education and Scientific Research (MoHESR) / Commission for Academic Accreditation (CAA)",
+  "version": "11.5",
+  "date": "2026-03-23",
+  "section": "Appendix A (performance bands)"
+ },
+ "last_reviewed": "2026-12-16",
+ "notes": [
+  "Weights are percentages of the total OBEF score; the six pillars add up to 100.",
+  "bands lists the lower bound of Very low, Low, Medium and High, then the top of the High band. For 5.1 (global rank) lower numbers are better, so the bands run from 2000 down to 150.",
+  "KPI 2.5 is split: for institutions with programmes tied to a mandatory professional licence, 2.5a (licence) and 2.5b (micro-credentials) share its 5% equally; otherwise 2.5b carries the full 5%. The weight shown for 2.5b is 0 because it depends on this rule.",
+  "This file restates published figures for convenience. The Ministry guidebook is the authority; check it before relying on any number."
+ ],
+ "pillars": [
+  {
+   "id": 1,
+   "en": "Employment outcomes",
+   "ar": "مخرجات التوظيف",
+   "weight": 25
+  },
+  {
+   "id": 2,
+   "en": "Learning outcomes",
+   "ar": "مخرجات التعلم",
+   "weight": 25
+  },
+  {
+   "id": 3,
+   "en": "Industry collaboration",
+   "ar": "الشراكة مع القطاع",
+   "weight": 20
+  },
+  {
+   "id": 4,
+   "en": "Research outcomes",
+   "ar": "مخرجات البحث العلمي",
+   "weight": 15
+  },
+  {
+   "id": 5,
+   "en": "Reputation",
+   "ar": "السمعة",
+   "weight": 10
+  },
+  {
+   "id": 6,
+   "en": "Community engagement",
+   "ar": "خدمة المجتمع",
+   "weight": 5
+  }
+ ],
+ "measures": [
+  {
+   "id": "1.1",
+   "pillar": 1,
+   "weight": 20,
+   "unit": "%",
+   "bands": [
+    0,
+    35,
+    65,
+    90,
+    100
+   ],
+   "higher_is_better": true,
+   "en": "Employment rate: in full-time work or further study within 12 months",
+   "ar": "معدل التوظيف: في عمل بدوام كامل أو دراسة لاحقة خلال 12 شهرًا"
+  },
+  {
+   "id": "1.2",
+   "pillar": 1,
+   "weight": 5,
+   "unit": "%",
+   "bands": [
+    0,
+    30,
+    60,
+    90,
+    100
+   ],
+   "higher_is_better": true,
+   "en": "Employment in jobs relevant to the specialisation",
+   "ar": "التوظيف في وظائف ذات صلة بالتخصص"
+  },
+  {
+   "id": "2.1",
+   "pillar": 2,
+   "weight": 7.5,
+   "unit": "%",
+   "bands": [
+    0,
+    30,
+    60,
+    90,
+    100
+   ],
+   "higher_is_better": true,
+   "en": "Assessment quality review score",
+   "ar": "درجة مراجعة جودة التقييم"
+  },
+  {
+   "id": "2.2",
+   "pillar": 2,
+   "weight": 5,
+   "unit": "%",
+   "bands": [
+    0,
+    50,
+    75,
+    90,
+    100
+   ],
+   "higher_is_better": true,
+   "en": "First-year retention",
+   "ar": "الاستبقاء من السنة الأولى إلى الثانية"
+  },
+  {
+   "id": "2.3",
+   "pillar": 2,
+   "weight": 2.5,
+   "unit": "/5",
+   "bands": [
+    0,
+    2,
+    3.5,
+    4.5,
+    5
+   ],
+   "higher_is_better": true,
+   "en": "Employer rating of interns",
+   "ar": "تقييم جهات العمل للمتدربين"
+  },
+  {
+   "id": "2.4",
+   "pillar": 2,
+   "weight": 2.5,
+   "unit": "/5",
+   "bands": [
+    0,
+    2,
+    3.5,
+    4.5,
+    5
+   ],
+   "higher_is_better": true,
+   "en": "Employer rating of hired graduates",
+   "ar": "تقييم جهات العمل للخريجين الموظفين"
+  },
+  {
+   "id": "2.5a",
+   "pillar": 2,
+   "weight": 5,
+   "unit": "%",
+   "bands": [
+    0,
+    30,
+    60,
+    90,
+    100
+   ],
+   "higher_is_better": true,
+   "en": "Graduates holding a professional licence (licensed programmes, 3 years on)",
+   "ar": "الخريجون الحاصلون على ترخيص مهني (البرامج المرخصة، بعد 3 سنوات)"
+  },
+  {
+   "id": "2.5b",
+   "pillar": 2,
+   "weight": 0,
+   "unit": "%",
+   "bands": [
+    0,
+    10,
+    20,
+    40,
+    50
+   ],
+   "higher_is_better": true,
+   "en": "Graduates with at least one micro-credential",
+   "ar": "الخريجون الحاصلون على شهادة مصغرة واحدة على الأقل"
+  },
+  {
+   "id": "2.6",
+   "pillar": 2,
+   "weight": 2.5,
+   "unit": "/5",
+   "bands": [
+    0,
+    2,
+    3.5,
+    4.5,
+    5
+   ],
+   "higher_is_better": true,
+   "en": "Student satisfaction with the learning experience",
+   "ar": "رضا الطلبة عن تجربة التعلم"
+  },
+  {
+   "id": "3.1",
+   "pillar": 3,
+   "weight": 5,
+   "unit": "%",
+   "bands": [
+    0,
+    10,
+    30,
+    50,
+    100
+   ],
+   "higher_is_better": true,
+   "en": "Graduates with a job offer from their placement organisation",
+   "ar": "الخريجون الحاصلون على عرض عمل من جهة التدريب"
+  },
+  {
+   "id": "3.2",
+   "pillar": 3,
+   "weight": 8,
+   "unit": "%",
+   "bands": [
+    0,
+    50,
+    70,
+    90,
+    100
+   ],
+   "higher_is_better": true,
+   "en": "Graduates who completed a work placement",
+   "ar": "الخريجون الذين أكملوا تدريبًا عمليًا"
+  },
+  {
+   "id": "3.3",
+   "pillar": 3,
+   "weight": 4,
+   "unit": "%",
+   "bands": [
+    0,
+    10,
+    20,
+    35,
+    100
+   ],
+   "higher_is_better": true,
+   "en": "Courses co-developed or co-delivered with industry",
+   "ar": "المقررات المطوّرة أو المقدّمة بالشراكة مع القطاع"
+  },
+  {
+   "id": "3.4",
+   "pillar": 3,
+   "weight": 3,
+   "unit": "AED",
+   "bands": [
+    0,
+    5000000.0,
+    15000000.0,
+    35000000.0,
+    50000000.0
+   ],
+   "higher_is_better": true,
+   "en": "Industry financial contributions (AED)",
+   "ar": "المساهمات المالية من القطاع (درهم)"
+  },
+  {
+   "id": "4.1",
+   "pillar": 4,
+   "weight": 2.55,
+   "unit": "#",
+   "bands": [
+    0,
+    2,
+    3,
+    5,
+    10
+   ],
+   "higher_is_better": true,
+   "en": "Peer-reviewed outputs per full-time academic and researcher",
+   "ar": "الإنتاج المحكّم لكل عضو هيئة تدريس وباحث بدوام كامل"
+  },
+  {
+   "id": "4.2",
+   "pillar": 4,
+   "weight": 1.5,
+   "unit": "x",
+   "bands": [
+    0,
+    0.8,
+    0.9,
+    2,
+    4
+   ],
+   "higher_is_better": true,
+   "en": "Field-weighted citation impact (FWCI)",
+   "ar": "أثر الاستشهادات الموزون حسب المجال (FWCI)"
+  },
+  {
+   "id": "4.3",
+   "pillar": 4,
+   "weight": 2.55,
+   "unit": "%",
+   "bands": [
+    0,
+    20,
+    40,
+    65,
+    75
+   ],
+   "higher_is_better": true,
+   "en": "Research projects with industry partners (5 years)",
+   "ar": "المشاريع البحثية مع شركاء من القطاع (5 سنوات)"
+  },
+  {
+   "id": "4.4",
+   "pillar": 4,
+   "weight": 4.5,
+   "unit": "%",
+   "bands": [
+    0,
+    3,
+    6,
+    12,
+    15
+   ],
+   "higher_is_better": true,
+   "en": "Students taking part in research",
+   "ar": "الطلبة المشاركون في البحث"
+  },
+  {
+   "id": "4.5",
+   "pillar": 4,
+   "weight": 1.95,
+   "unit": "#",
+   "bands": [
+    0,
+    1,
+    4,
+    8,
+    10
+   ],
+   "higher_is_better": true,
+   "en": "Research impact units (5 years)",
+   "ar": "وحدات أثر البحث (5 سنوات)"
+  },
+  {
+   "id": "4.6",
+   "pillar": 4,
+   "weight": 1.95,
+   "unit": "#",
+   "bands": [
+    0,
+    1,
+    4,
+    8,
+    10
+   ],
+   "higher_is_better": true,
+   "en": "Intellectual property awarded or held (5 years)",
+   "ar": "الملكية الفكرية الممنوحة أو المملوكة (5 سنوات)"
+  },
+  {
+   "id": "5.1",
+   "pillar": 5,
+   "weight": 3,
+   "unit": "rank",
+   "bands": [
+    2000,
+    500,
+    400,
+    300,
+    150
+   ],
+   "higher_is_better": false,
+   "en": "Best global rank (QS, THE or ARWU); empty if unranked",
+   "ar": "أفضل ترتيب عالمي (QS أو THE أو ARWU)؛ فارغ إن لم تُصنَّف"
+  },
+  {
+   "id": "5.2",
+   "pillar": 5,
+   "weight": 3,
+   "unit": "%",
+   "bands": [
+    0,
+    30,
+    60,
+    90,
+    100
+   ],
+   "higher_is_better": true,
+   "en": "Eligible programmes with international accreditation",
+   "ar": "البرامج المؤهلة الحاصلة على اعتماد دولي"
+  },
+  {
+   "id": "5.3",
+   "pillar": 5,
+   "weight": 2,
+   "unit": "%",
+   "bands": [
+    0,
+    1,
+    3,
+    5,
+    10
+   ],
+   "higher_is_better": true,
+   "en": "Students in international dual or joint degrees",
+   "ar": "الطلبة في درجات دولية مزدوجة أو مشتركة"
+  },
+  {
+   "id": "5.4",
+   "pillar": 5,
+   "weight": 2,
+   "unit": "%",
+   "bands": [
+    0,
+    10,
+    20,
+    40,
+    80
+   ],
+   "higher_is_better": true,
+   "en": "Research with an international partner (5 years)",
+   "ar": "البحث مع شريك دولي (5 سنوات)"
+  },
+  {
+   "id": "6.1",
+   "pillar": 6,
+   "weight": 3,
+   "unit": "#",
+   "bands": [
+    0,
+    5,
+    10,
+    20,
+    25
+   ],
+   "higher_is_better": true,
+   "en": "Academic events with student participation per year",
+   "ar": "الفعاليات الأكاديمية بمشاركة الطلبة سنويًا"
+  },
+  {
+   "id": "6.2",
+   "pillar": 6,
+   "weight": 2,
+   "unit": "#",
+   "bands": [
+    0,
+    5,
+    10,
+    20,
+    25
+   ],
+   "higher_is_better": true,
+   "en": "Events and initiatives for the community per year",
+   "ar": "الفعاليات والمبادرات المجتمعية سنويًا"
+  }
+ ]
+}
