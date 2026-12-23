@@ -11,6 +11,7 @@ Answer short questions about your data and processes, and in about 10 minutes ge
 | **[STATS](https://stats.syngymaxim.com/?utm_source=github&utm_medium=readme&utm_campaign=readiness-tools)** | United States | The STATS earnings accountability rule (effective 1 July 2027), which replaces FVT/GE reporting | English |
 | **[Istifa (استيفاء)](https://istifa.syngymaxim.com/?utm_source=github&utm_medium=readme&utm_campaign=readiness-tools)** | Saudi Arabia | ETEC/NCAAA accreditation, Masar, TVTC licensing, SCFHS licensure exams, HRDF programmes, graduate employment and records | Arabic and English |
 | **[Natija (نتيجة)](https://natija.syngymaxim.com/?utm_source=github&utm_medium=readme&utm_campaign=readiness-tools)** | United Arab Emirates | Federal Decree-Law No. 31 of 2025, CAA accreditation, HEDB (formerly CHEDS) data and the 24-measure MoHESR Outcome-Based Evaluation Framework (OBEF) | Arabic and English |
+| **[SMAX price calculator](https://smax-pricing.syngymaxim.com/?utm_source=github&utm_medium=readme&utm_campaign=readiness-tools)** | United States | Not a readiness check: a budget range for SMAX (licence, implementation, hosting, and maintenance and support) | English |
 
 Made by [SyngyMAXIM](https://syngymaxim.com/?utm_source=github&utm_medium=readme&utm_campaign=readiness-tools), the makers of [SMAX](https://syngymaxim.com/smax.html?utm_source=github&utm_medium=readme&utm_campaign=readiness-tools), the student information system for career colleges, colleges and multi-college universities.
 
@@ -42,9 +43,17 @@ Under Federal Decree-Law No. 31 of 2025, the Ministry scores every institution o
 
 ---
 
+## SMAX price calculator
+
+Answer a short questionnaire about your college, the modules you need and the services you want, and see a low-to-high budget range for each part of the price. It is a range for planning, not a quote. It asks for your name and work email before showing the estimate.
+
+**[Open the SMAX price calculator →](https://smax-pricing.syngymaxim.com/?utm_source=github&utm_medium=readme&utm_campaign=readiness-tools)** · [Details](tools/pricing.md)
+
+---
+
 ## Install them as apps
 
-Each tool installs like an app, with its own window and icon, and works offline once opened.
+Each readiness check installs like an app, with its own window and icon, and works offline once opened.
 
 - **Chrome or Edge (Windows, macOS, Linux, ChromeOS):** open the tool, then click the install icon in the address bar, or **Install as an app** at the bottom of the page.
 - **Android:** open the tool in Chrome, then tap **Install app** (or **Add to Home screen**) in the menu.
@@ -54,9 +63,10 @@ Updates arrive automatically when rules change. There is nothing to download fro
 
 ## Privacy
 
-- No sign-up, no account and no upload. Answers are kept in your browser's local storage on your own device, and **Start over** clears them.
+- Readiness checks: no sign-up, no account and no upload. Answers are kept in your browser's local storage on your own device, and **Start over** clears them.
 - Pages use Google Analytics for anonymous page counts. Your answers are never sent.
 - Sharing your results (copy, print or save as PDF) is always your choice.
+- The SMAX price calculator is different: it asks for your name and work email before showing the estimate, and sends them with your answers to SyngyMAXIM so we can follow up.
 
 ## Open data
 

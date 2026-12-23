@@ -2,6 +2,9 @@
 
 Rule updates and notable changes to the tools.
 
+## 2026-12-22
+- SMAX price calculator added: a budget range for SMAX by licence, implementation, hosting, and maintenance and support.
+
 ## 2026-12-16
 - All three tools can be installed as apps and work offline once opened.
 - Natija: redesigned with shorter questions, print or save as PDF, and sample figures for the OBEF estimator.
