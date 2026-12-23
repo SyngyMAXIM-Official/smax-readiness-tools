@@ -11,7 +11,7 @@
 | Time | About 3 minutes |
 | Cost | Free, no account needed |
 | Data | Your contact details and answers are sent to SyngyMAXIM when you ask for your estimate |
-| Related product | [SMAX 7.0](https://syngymaxim.com/smax-7.html?utm_source=github&utm_medium=readme&utm_campaign=readiness-tools) |
+| Related product | [SMAX](https://syngymaxim.com/smax.html?utm_source=github&utm_medium=readme&utm_campaign=readiness-tools) |
 
 ## What you get
 
